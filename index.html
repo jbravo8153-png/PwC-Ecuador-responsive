@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PwC Ecuador – Consultoría Organizacional (Rediseño Responsive)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__row">
+      <a class="brand" href="#" aria-label="Inicio PwC">
+        <span class="brand__pwc">pwc</span>
+        <span class="brand__dot" aria-hidden="true"></span>
+      </a>
+
+      <button class="menuBtn" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <nav id="menu" class="menu" aria-label="Menú principal">
+        <a class="menu__link" href="#">Soluciones</a>
+        <a class="menu__link" href="#">Industrias</a>
+        <a class="menu__link" href="#">Trabaja con Nosotros</a>
+        <a class="menu__link" href="#">Acerca de Nosotros</a>
+        <a class="menu__cta" href="#contacto">Contactar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Consultoría Organizacional">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <p class="crumbs">PwC Ecuador / Soluciones / <strong>Consultoría Organizacional</strong></p>
+
+        <h1 class="h1">Consultoría Organizacional</h1>
+        <p class="lead">
+          Acompañamos a las organizaciones desde la estrategia hasta la ejecución, priorizando claridad,
+          eficiencia y una experiencia digital accesible en todos los dispositivos.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#contacto">Hablar con un experto</a>
+          <a class="btn btn--ghost" href="#servicios">Ver servicios</a>
+        </div>
+
+        <ul class="meta">
+          <li>✔ Navegación interna rápida</li>
+          <li>✔ Diseño responsive (móvil, tablet, escritorio)</li>
+          <li>✔ Accesibilidad: foco visible + teclado</li>
+        </ul>
+      </div>
+
+      <div class="hero__media" role="img" aria-label="Imagen referencial de consultoría"></div>
+    </div>
+  </section>
+
+  <!-- Subnav sticky -->
+  <nav class="subnav" aria-label="Navegación de sección">
+    <div class="container subnav__row">
+      <a class="subnav__link is-active" href="#que-hacemos">Qué hacemos</a>
+      <a class="subnav__link" href="#servicios">Servicios</a>
+      <a class="subnav__link" href="#beneficios">Beneficios</a>
+      <a class="subnav__link" href="#casos">Casos</a>
+      <a class="subnav__link" href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <main id="contenido">
+    <!-- Qué hacemos -->
+    <section id="que-hacemos" class="section">
+      <div class="container">
+        <h2 class="h2">Qué hacemos</h2>
+        <div class="twoCol">
+          <p class="p">
+            Convertimos objetivos estratégicos en planes ejecutables. En el rediseño se mejora la lectura
+            y el escaneo del contenido: menos “bloques largos” y más estructura (tarjetas, listas y CTA).
+          </p>
+          <div class="callout">
+            <p class="callout__title">Mejora clave</p>
+            <p class="p muted">
+              En tablet horizontal y móvil, el hero se reordena para evitar recortes de imagen y exceso de espacios.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="section section--alt">
+      <div class="container">
+        <h2 class="h2">Servicios relacionados</h2>
+
+        <div class="cards">
+          <article class="card">
+            <h3 class="h3">Estrategia y modelo operativo</h3>
+            <p class="p muted">Diseño de estructura, roles, responsabilidades y priorización de iniciativas.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="h3">Mejora de procesos</h3>
+            <p class="p muted">Mapeo, simplificación y estandarización con indicadores claros.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="h3">Gestión del cambio</h3>
+            <p class="p muted">Comunicación, adopción, capacitación y seguimiento de impacto.</p>
+          </article>
+
+          <article class="card">
+            <h3 class="h3">Talento y cultura</h3>
+            <p class="p muted">Diagnóstico cultural, capacidades críticas y planes de desarrollo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="section">
+      <div class="container">
+        <h2 class="h2">Beneficios del rediseño</h2>
+        <div class="benefits">
+          <div class="benefit">✅ Menos scroll “innecesario” en móvil</div>
+          <div class="benefit">✅ Mejor aprovechamiento del ancho en tablet landscape</div>
+          <div class="benefit">✅ Submenú sticky para navegar por secciones</div>
+          <div class="benefit">✅ Tarjetas para lectura rápida</div>
+          <div class="benefit">✅ Foco visible + navegación por teclado</div>
+          <div class="benefit">✅ CTA claros (contacto / servicios)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Casos -->
+    <section id="casos" class="section section--alt">
+      <div class="container">
+        <h2 class="h2">Casos (demo)</h2>
+        <div class="timeline">
+          <div class="step">
+            <span class="step__n">1</span>
+            <div>
+              <p class="step__t">Diagnóstico</p>
+              <p class="p muted">Identificación de fricciones de lectura, recortes y espacios excesivos.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step__n">2</span>
+            <div>
+              <p class="step__t">Rediseño</p>
+              <p class="p muted">Grid/Flex + media queries + subnav sticky + componentes escaneables.</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step__n">3</span>
+            <div>
+              <p class="step__t">Validación</p>
+              <p class="p muted">Pruebas en 3 vistas y validación HTML/CSS.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <h2 class="h2">Contacto</h2>
+        <form class="form" aria-label="Formulario de contacto (demo)">
+          <label class="label">
+            Nombre
+            <input class="input" type="text" placeholder="Tu nombre" />
+          </label>
+
+          <label class="label">
+            Correo
+            <input class="input" type="email" placeholder="tu@correo.com" />
+          </label>
+
+          <label class="label">
+            Mensaje
+            <textarea class="input" rows="4" placeholder="¿En qué necesitas ayuda?"></textarea>
+          </label>
+
+          <button class="btn btn--primary" type="button">Enviar (demo)</button>
+          <p class="p muted">*Formulario ilustrativo para el caso de estudio.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__row">
+        <p><strong>PwC Ecuador</strong> – Rediseño responsive (actividad académica).</p>
+        <p class="muted">HTML5 + CSS3 (Grid/Flex) + Media Queries + Accesibilidad + JS.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
